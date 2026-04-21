@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Functional_Programming/1.0.0": {
+        "runtime": {
+          "Functional_Programming.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Functional_Programming/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
