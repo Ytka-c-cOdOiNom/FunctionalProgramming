@@ -1,0 +1,15 @@
+E:\for VS\projects\Functional_Programming\Functional_Programming\bin\Debug\net8.0\Functional_Programming.exe
+E:\for VS\projects\Functional_Programming\Functional_Programming\bin\Debug\net8.0\Functional_Programming.deps.json
+E:\for VS\projects\Functional_Programming\Functional_Programming\bin\Debug\net8.0\Functional_Programming.runtimeconfig.json
+E:\for VS\projects\Functional_Programming\Functional_Programming\bin\Debug\net8.0\Functional_Programming.dll
+E:\for VS\projects\Functional_Programming\Functional_Programming\bin\Debug\net8.0\Functional_Programming.pdb
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.GeneratedMSBuildEditorConfig.editorconfig
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.AssemblyInfoInputs.cache
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.AssemblyInfo.cs
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.csproj.CoreCompileInputs.cache
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.sourcelink.json
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.dll
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\refint\Functional_Programming.dll
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.pdb
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\Functional_Programming.genruntimeconfig.cache
+E:\for VS\projects\Functional_Programming\Functional_Programming\obj\Debug\net8.0\ref\Functional_Programming.dll
